@@ -1,0 +1,23 @@
+Banking77 · 수업용 가공 데이터
+
+원자료
+PolyAI, BANKING77, 2020. © PolyAI.
+Iñigo Casanueva, Tadas Temčinas, Daniela Gerz, Matthew Henderson, Ivan Vulić.
+Efficient Intent Detection with Dual Sentence Encoders. NLP for Conversational AI, 2020.
+https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data
+https://aclanthology.org/2020.nlp4convai-1.5/
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+
+이 패키지의 데이터에 적용한 변경
+원본 영어 문의를 사용하고 공백과 ID를 정리했습니다. 77개 의도에 4개 업무 그룹을 부여했습니다.
+중복·유사 문항의 분할 간 겹침을 줄이고 원본 학습 데이터에서 검증 문항을 분리했습니다.
+검증 후보 2,000건에서 21건의 업무 그룹을 교정하고 13건을 제외했습니다.
+학습 후보의 개별 정답은 수업에서 검토할 수 있도록 기본 매핑을 유지했습니다.
+학습 후보 7,887건 · 검증 1,987건 · 독립 테스트 3,060건입니다.
+검수한 테스트는 세부 의도를 제외하고 별도 보관했습니다. CP-06에서 후보를 확정한 뒤에만 사용합니다.
+4개 업무 그룹은 수업용으로 정의했습니다. 출처·라이선스·변경 사항을 함께 표시하세요.
+
+teacher_val.jsonl은 Qwen2.5-7B-Instruct가 고정 지시문으로 생성한 검증용 응답입니다.
+https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+모델 가중치는 포함하지 않습니다. 사용 버전은 plan.py에 기록했습니다.
