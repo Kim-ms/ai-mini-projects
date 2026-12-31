@@ -1,0 +1,16 @@
+{
+  "reference": "R1_e2",
+  "comparison": "R2_e2",
+  "hypothesis": "본인 의사와 무관, 승인하지 않은 결제 문항을 학습 풀에서 security로 교정, 해당 유형의 보안 누락이 감소",
+  "success": "보안 누락 8건 이하, 일반→보안 22건 이하, 일반·전체 정확도 97% 이상, 형식 오류 0건, 최대 할당 13 GiB 이하",
+  "controls": "3,000건·시드 42·LoRA(r=16, LR 2e-4, 3 에폭)·검증 세트·지시문 동일, 교사 응답 미사용, drop 15건 유지",
+  "changes": {
+    "added": 0,
+    "removed": 0,
+    "relabeled": 5,
+    "order_changed": false
+  },
+  "settings": {},
+  "train2": "b0bd12fb80c849bee5f92be47249f3497980f37a3c50ed5dc094582087249809",
+  "distilled": false
+}

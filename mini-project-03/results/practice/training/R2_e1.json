@@ -1,0 +1,874 @@
+{
+  "name": "R2_e1",
+  "method": "lora",
+  "seed": 42,
+  "epoch": 1,
+  "micro_batch": 8,
+  "accumulation": 4,
+  "effective_batch": 32,
+  "gc": false,
+  "max_lr": 0.0002,
+  "index_order_sha256": "9f53ec3135fc5cb9aff51afa71e3c711487e026885dea6ae7b7f5df8d0674676",
+  "optimizer_steps": 94,
+  "total_steps": 94,
+  "samples": 3000,
+  "targets": 21000,
+  "train_seconds": 54.663,
+  "train_loss": 0.06319569,
+  "train_peak_bytes": 9732521984,
+  "load_gib": 0.9367,
+  "trainable": 2162688,
+  "grad_checkpointing": false,
+  "train_precision": "fp32 params / bf16 autocast",
+  "train_peak_gib": 9.0641,
+  "train_reserved_gib": 21.9785,
+  "updates": [
+    {
+      "step": 1,
+      "loss": 0.33913565,
+      "lr": 0.0,
+      "grad_norm": 20.232286,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 291
+    },
+    {
+      "step": 2,
+      "loss": 0.41734511,
+      "lr": 1.4285714285714285e-05,
+      "grad_norm": 21.849339,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 287
+    },
+    {
+      "step": 3,
+      "loss": 0.17811747,
+      "lr": 2.857142857142857e-05,
+      "grad_norm": 10.65112,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 297
+    },
+    {
+      "step": 4,
+      "loss": 0.2570067,
+      "lr": 4.2857142857142856e-05,
+      "grad_norm": 11.036828,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 295
+    },
+    {
+      "step": 5,
+      "loss": 0.17624094,
+      "lr": 5.714285714285714e-05,
+      "grad_norm": 6.902786,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 306
+    },
+    {
+      "step": 6,
+      "loss": 0.15793444,
+      "lr": 7.142857142857143e-05,
+      "grad_norm": 2.218155,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 285
+    },
+    {
+      "step": 7,
+      "loss": 0.09925392,
+      "lr": 8.571428571428571e-05,
+      "grad_norm": 1.051772,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 8,
+      "loss": 0.12090136,
+      "lr": 0.0001,
+      "grad_norm": 1.523499,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 299
+    },
+    {
+      "step": 9,
+      "loss": 0.11127054,
+      "lr": 0.00011428571428571428,
+      "grad_norm": 1.597007,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 285
+    },
+    {
+      "step": 10,
+      "loss": 0.13308643,
+      "lr": 0.00012857142857142858,
+      "grad_norm": 0.850346,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 314
+    },
+    {
+      "step": 11,
+      "loss": 0.12479783,
+      "lr": 0.00014285714285714287,
+      "grad_norm": 2.530964,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 299
+    },
+    {
+      "step": 12,
+      "loss": 0.13021757,
+      "lr": 0.00015714285714285716,
+      "grad_norm": 2.08558,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 277
+    },
+    {
+      "step": 13,
+      "loss": 0.09995422,
+      "lr": 0.00017142857142857143,
+      "grad_norm": 1.951663,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 310
+    },
+    {
+      "step": 14,
+      "loss": 0.12201566,
+      "lr": 0.00018571428571428572,
+      "grad_norm": 1.267029,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 294
+    },
+    {
+      "step": 15,
+      "loss": 0.10103687,
+      "lr": 0.0002,
+      "grad_norm": 1.001127,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 282
+    },
+    {
+      "step": 16,
+      "loss": 0.0693478,
+      "lr": 0.0001992537313432836,
+      "grad_norm": 0.611265,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 284
+    },
+    {
+      "step": 17,
+      "loss": 0.1081984,
+      "lr": 0.00019850746268656718,
+      "grad_norm": 1.100533,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 292
+    },
+    {
+      "step": 18,
+      "loss": 0.10161659,
+      "lr": 0.00019776119402985077,
+      "grad_norm": 2.153152,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 279
+    },
+    {
+      "step": 19,
+      "loss": 0.07641605,
+      "lr": 0.00019701492537313434,
+      "grad_norm": 1.487921,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 302
+    },
+    {
+      "step": 20,
+      "loss": 0.06065168,
+      "lr": 0.0001962686567164179,
+      "grad_norm": 0.780297,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 284
+    },
+    {
+      "step": 21,
+      "loss": 0.05468623,
+      "lr": 0.0001955223880597015,
+      "grad_norm": 0.909107,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 291
+    },
+    {
+      "step": 22,
+      "loss": 0.05455595,
+      "lr": 0.00019477611940298508,
+      "grad_norm": 1.21398,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 294
+    },
+    {
+      "step": 23,
+      "loss": 0.06109482,
+      "lr": 0.00019402985074626867,
+      "grad_norm": 1.522305,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 24,
+      "loss": 0.11641611,
+      "lr": 0.00019328358208955224,
+      "grad_norm": 1.765592,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 300
+    },
+    {
+      "step": 25,
+      "loss": 0.10174676,
+      "lr": 0.00019253731343283584,
+      "grad_norm": 2.337526,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 323
+    },
+    {
+      "step": 26,
+      "loss": 0.04005906,
+      "lr": 0.0001917910447761194,
+      "grad_norm": 1.08895,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 286
+    },
+    {
+      "step": 27,
+      "loss": 0.07233696,
+      "lr": 0.00019104477611940298,
+      "grad_norm": 1.944378,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 309
+    },
+    {
+      "step": 28,
+      "loss": 0.06605307,
+      "lr": 0.00019029850746268658,
+      "grad_norm": 1.447504,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 310
+    },
+    {
+      "step": 29,
+      "loss": 0.11185684,
+      "lr": 0.00018955223880597015,
+      "grad_norm": 2.457605,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 312
+    },
+    {
+      "step": 30,
+      "loss": 0.10426338,
+      "lr": 0.00018880597014925374,
+      "grad_norm": 2.519646,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 308
+    },
+    {
+      "step": 31,
+      "loss": 0.08974797,
+      "lr": 0.00018805970149253734,
+      "grad_norm": 2.674407,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 309
+    },
+    {
+      "step": 32,
+      "loss": 0.05400029,
+      "lr": 0.0001873134328358209,
+      "grad_norm": 0.917892,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 277
+    },
+    {
+      "step": 33,
+      "loss": 0.05767443,
+      "lr": 0.00018656716417910448,
+      "grad_norm": 1.177602,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 312
+    },
+    {
+      "step": 34,
+      "loss": 0.03621193,
+      "lr": 0.00018582089552238805,
+      "grad_norm": 0.823836,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 297
+    },
+    {
+      "step": 35,
+      "loss": 0.05311408,
+      "lr": 0.00018507462686567165,
+      "grad_norm": 0.577985,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 294
+    },
+    {
+      "step": 36,
+      "loss": 0.03238273,
+      "lr": 0.00018432835820895524,
+      "grad_norm": 0.880648,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 287
+    },
+    {
+      "step": 37,
+      "loss": 0.08318241,
+      "lr": 0.0001835820895522388,
+      "grad_norm": 0.819484,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 295
+    },
+    {
+      "step": 38,
+      "loss": 0.07709192,
+      "lr": 0.0001828358208955224,
+      "grad_norm": 0.789142,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 287
+    },
+    {
+      "step": 39,
+      "loss": 0.04010542,
+      "lr": 0.00018208955223880598,
+      "grad_norm": 0.532883,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 306
+    },
+    {
+      "step": 40,
+      "loss": 0.06604978,
+      "lr": 0.00018134328358208958,
+      "grad_norm": 0.868857,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 305
+    },
+    {
+      "step": 41,
+      "loss": 0.02410768,
+      "lr": 0.00018059701492537314,
+      "grad_norm": 0.541065,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 311
+    },
+    {
+      "step": 42,
+      "loss": 0.02811039,
+      "lr": 0.00017985074626865671,
+      "grad_norm": 0.549594,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 301
+    },
+    {
+      "step": 43,
+      "loss": 0.0305111,
+      "lr": 0.0001791044776119403,
+      "grad_norm": 0.590058,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 325
+    },
+    {
+      "step": 44,
+      "loss": 0.0368852,
+      "lr": 0.00017835820895522388,
+      "grad_norm": 1.179094,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 303
+    },
+    {
+      "step": 45,
+      "loss": 0.02319303,
+      "lr": 0.00017761194029850748,
+      "grad_norm": 0.396124,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 288
+    },
+    {
+      "step": 46,
+      "loss": 0.02732579,
+      "lr": 0.00017686567164179107,
+      "grad_norm": 0.630203,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 295
+    },
+    {
+      "step": 47,
+      "loss": 0.04198536,
+      "lr": 0.00017611940298507464,
+      "grad_norm": 0.603984,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 293
+    },
+    {
+      "step": 48,
+      "loss": 0.01535525,
+      "lr": 0.0001753731343283582,
+      "grad_norm": 0.456981,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 305
+    },
+    {
+      "step": 49,
+      "loss": 0.01641457,
+      "lr": 0.00017462686567164178,
+      "grad_norm": 0.548631,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 297
+    },
+    {
+      "step": 50,
+      "loss": 0.00762655,
+      "lr": 0.00017388059701492538,
+      "grad_norm": 0.302067,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 296
+    },
+    {
+      "step": 51,
+      "loss": 0.02808458,
+      "lr": 0.00017313432835820895,
+      "grad_norm": 1.167976,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 296
+    },
+    {
+      "step": 52,
+      "loss": 0.07499982,
+      "lr": 0.00017238805970149255,
+      "grad_norm": 1.178132,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 328
+    },
+    {
+      "step": 53,
+      "loss": 0.03182429,
+      "lr": 0.00017164179104477614,
+      "grad_norm": 0.97677,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 313
+    },
+    {
+      "step": 54,
+      "loss": 0.05204476,
+      "lr": 0.0001708955223880597,
+      "grad_norm": 1.12676,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 304
+    },
+    {
+      "step": 55,
+      "loss": 0.07006217,
+      "lr": 0.00017014925373134328,
+      "grad_norm": 0.980794,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 298
+    },
+    {
+      "step": 56,
+      "loss": 0.04001847,
+      "lr": 0.00016940298507462685,
+      "grad_norm": 0.897129,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 344
+    },
+    {
+      "step": 57,
+      "loss": 0.00811203,
+      "lr": 0.00016865671641791045,
+      "grad_norm": 0.300309,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 302
+    },
+    {
+      "step": 58,
+      "loss": 0.02860028,
+      "lr": 0.00016791044776119405,
+      "grad_norm": 0.640294,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 318
+    },
+    {
+      "step": 59,
+      "loss": 0.02450868,
+      "lr": 0.00016716417910447761,
+      "grad_norm": 1.112972,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 301
+    },
+    {
+      "step": 60,
+      "loss": 0.01847891,
+      "lr": 0.0001664179104477612,
+      "grad_norm": 0.606095,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 281
+    },
+    {
+      "step": 61,
+      "loss": 0.03784628,
+      "lr": 0.00016567164179104478,
+      "grad_norm": 0.942673,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 292
+    },
+    {
+      "step": 62,
+      "loss": 0.0361741,
+      "lr": 0.00016492537313432838,
+      "grad_norm": 0.919368,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 297
+    },
+    {
+      "step": 63,
+      "loss": 0.0123485,
+      "lr": 0.00016417910447761195,
+      "grad_norm": 0.45421,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 284
+    },
+    {
+      "step": 64,
+      "loss": 0.03709532,
+      "lr": 0.00016343283582089552,
+      "grad_norm": 0.718556,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 281
+    },
+    {
+      "step": 65,
+      "loss": 0.0437332,
+      "lr": 0.00016268656716417911,
+      "grad_norm": 0.873381,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 307
+    },
+    {
+      "step": 66,
+      "loss": 0.00588604,
+      "lr": 0.00016194029850746268,
+      "grad_norm": 0.167687,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 301
+    },
+    {
+      "step": 67,
+      "loss": 0.01860104,
+      "lr": 0.00016119402985074628,
+      "grad_norm": 0.408147,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 295
+    },
+    {
+      "step": 68,
+      "loss": 0.01960725,
+      "lr": 0.00016044776119402988,
+      "grad_norm": 0.566229,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 315
+    },
+    {
+      "step": 69,
+      "loss": 0.04444591,
+      "lr": 0.00015970149253731345,
+      "grad_norm": 0.866206,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 291
+    },
+    {
+      "step": 70,
+      "loss": 0.02378554,
+      "lr": 0.00015895522388059702,
+      "grad_norm": 0.518192,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 71,
+      "loss": 0.02432836,
+      "lr": 0.00015820895522388059,
+      "grad_norm": 0.60665,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 301
+    },
+    {
+      "step": 72,
+      "loss": 0.01489846,
+      "lr": 0.00015746268656716418,
+      "grad_norm": 0.435358,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 73,
+      "loss": 0.01335812,
+      "lr": 0.00015671641791044778,
+      "grad_norm": 0.486086,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 295
+    },
+    {
+      "step": 74,
+      "loss": 0.01544694,
+      "lr": 0.00015597014925373135,
+      "grad_norm": 0.564584,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 297
+    },
+    {
+      "step": 75,
+      "loss": 0.00658574,
+      "lr": 0.00015522388059701495,
+      "grad_norm": 0.336674,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 307
+    },
+    {
+      "step": 76,
+      "loss": 0.03596381,
+      "lr": 0.00015447761194029851,
+      "grad_norm": 0.764666,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 315
+    },
+    {
+      "step": 77,
+      "loss": 0.06367145,
+      "lr": 0.00015373134328358208,
+      "grad_norm": 1.033264,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 294
+    },
+    {
+      "step": 78,
+      "loss": 0.04429233,
+      "lr": 0.00015298507462686568,
+      "grad_norm": 1.295388,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 319
+    },
+    {
+      "step": 79,
+      "loss": 0.02155973,
+      "lr": 0.00015223880597014925,
+      "grad_norm": 0.542414,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 303
+    },
+    {
+      "step": 80,
+      "loss": 0.01350391,
+      "lr": 0.00015149253731343285,
+      "grad_norm": 0.70821,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 81,
+      "loss": 0.02311466,
+      "lr": 0.00015074626865671642,
+      "grad_norm": 0.862145,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 82,
+      "loss": 0.03997046,
+      "lr": 0.00015000000000000001,
+      "grad_norm": 1.002795,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 293
+    },
+    {
+      "step": 83,
+      "loss": 0.00935335,
+      "lr": 0.0001492537313432836,
+      "grad_norm": 0.306964,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 301
+    },
+    {
+      "step": 84,
+      "loss": 0.02721918,
+      "lr": 0.00014850746268656718,
+      "grad_norm": 0.637244,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 313
+    },
+    {
+      "step": 85,
+      "loss": 0.06381156,
+      "lr": 0.00014776119402985075,
+      "grad_norm": 0.77986,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 289
+    },
+    {
+      "step": 86,
+      "loss": 0.02702798,
+      "lr": 0.00014701492537313432,
+      "grad_norm": 1.0084,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 276
+    },
+    {
+      "step": 87,
+      "loss": 0.03572526,
+      "lr": 0.00014626865671641792,
+      "grad_norm": 0.443539,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 327
+    },
+    {
+      "step": 88,
+      "loss": 0.02194825,
+      "lr": 0.0001455223880597015,
+      "grad_norm": 0.801098,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 286
+    },
+    {
+      "step": 89,
+      "loss": 0.01707764,
+      "lr": 0.00014477611940298508,
+      "grad_norm": 0.640398,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 301
+    },
+    {
+      "step": 90,
+      "loss": 0.03416979,
+      "lr": 0.00014402985074626868,
+      "grad_norm": 0.529528,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 297
+    },
+    {
+      "step": 91,
+      "loss": 0.01483229,
+      "lr": 0.00014328358208955225,
+      "grad_norm": 0.460537,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 304
+    },
+    {
+      "step": 92,
+      "loss": 0.01851491,
+      "lr": 0.00014253731343283582,
+      "grad_norm": 0.493145,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 308
+    },
+    {
+      "step": 93,
+      "loss": 0.05577298,
+      "lr": 0.00014179104477611942,
+      "grad_norm": 0.826068,
+      "samples": 32,
+      "target_tokens": 224,
+      "seq_len": 295
+    },
+    {
+      "step": 94,
+      "loss": 0.02333568,
+      "lr": 0.00014104477611940298,
+      "grad_norm": 0.575534,
+      "samples": 24,
+      "target_tokens": 168,
+      "seq_len": 289
+    }
+  ],
+  "weight_sha": "7a89e236657e46fd7ff50919be497514e76a31df7b95c6c901c0a9e3ed698155"
+}

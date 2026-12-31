@@ -1,0 +1,29 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.27.1",
+    "accelerate": "1.16.0",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.51.0",
+    "huggingface-hub": "2.8.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "numpy": "2.1.2",
+    "triton": "3.4.0"
+  },
+  "use_hub_kernels": false,
+  "offline_workers": true,
+  "cuda": "12.8",
+  "torch_version": "2.8.0+cu128",
+  "cuda_available": true,
+  "free_disk_gib": 67309.6,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_gib": 23.518,
+  "free_gpu_gib": 23.13,
+  "bf16": true,
+  "capability": [
+    8,
+    9
+  ]
+}

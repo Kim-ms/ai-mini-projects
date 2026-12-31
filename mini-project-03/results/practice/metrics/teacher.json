@@ -1,0 +1,47 @@
+{
+  "name": "teacher",
+  "n": 1987,
+  "correct": 1803,
+  "accuracy_pct": 90.73980875691998,
+  "invalid": 0,
+  "format_ok_pct": 100.0,
+  "security_n": 144,
+  "missed": 40,
+  "miss_pct": 27.77777777777778,
+  "general_n": 1843,
+  "false_security": 39,
+  "false_pct": 2.1161150298426477,
+  "general_correct": 1699,
+  "general_pct": 92.18665219750407,
+  "confusion": {
+    "security": {
+      "security": 104,
+      "card": 3,
+      "transaction": 37,
+      "account": 0,
+      "invalid": 0
+    },
+    "card": {
+      "security": 18,
+      "card": 367,
+      "transaction": 27,
+      "account": 13,
+      "invalid": 0
+    },
+    "transaction": {
+      "security": 17,
+      "card": 9,
+      "transaction": 1153,
+      "account": 35,
+      "invalid": 0
+    },
+    "account": {
+      "security": 4,
+      "card": 15,
+      "transaction": 6,
+      "account": 179,
+      "invalid": 0
+    }
+  },
+  "source": "Qwen2.5-7B-Instruct · 고정 프롬프트 검증용"
+}

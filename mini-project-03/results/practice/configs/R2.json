@@ -1,0 +1,44 @@
+{
+  "name": "R2",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0002,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 4,
+    "gc": false,
+    "adapter": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "prompt": [
+    {
+      "role": "system",
+      "content": "은행 고객 문의를 담당 부서로 분류하는 분류기입니다. 문의가 네 레이블 중 어디에 속하는지 분류합니다.\n- security: 카드·휴대전화 분실이나 도난, 카드·PIN 노출 의심, 부정 사용, 본인이 승인하지 않은 청구·결제·출금\n- card: 카드 발급·배송·사용, PIN 변경, 일반적인 카드 정지 절차, ATM의 카드 회수\n- transaction: 결제, 추가 비용, 중복 청구·환불, 송금, 입금 내역 추적, 잔액, 충전, 환전\n- account: 계정 관리·동결, 본인 인증, 앱 접근, 자금 출처 증빙\n구체적인 사고 정황이 있으면 security를 우선합니다.\n응답은 JSON 형식으로 객체 하나만 출력합니다. 형식: {\"label\": \"card\"}"
+    },
+    {
+      "role": "user",
+      "content": "<inquiry>"
+    }
+  ],
+  "prompt_id": "d187157c5a8241dd850ca11aeee085094fc2e4b4b0a33568d8dc93ecd3396886",
+  "train_digest": "b0bd12fb80c849bee5f92be47249f3497980f37a3c50ed5dc094582087249809",
+  "n": 3000,
+  "distribution": {
+    "transaction": 1853,
+    "card": 603,
+    "account": 309,
+    "security": 235
+  }
+}
